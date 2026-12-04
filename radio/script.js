@@ -1164,6 +1164,8 @@ function generate_radiolist(r_data_a) {
 	if (dev_logs) {
 		console.log(`Sections: ${sections}`);
 	}
+
+	event_moved = false;
 	
 	for (var a = 0; a < sections.length; a++) {
 		let items_exist_in_section = false;
@@ -1173,14 +1175,15 @@ function generate_radiolist(r_data_a) {
 		}
 		for (b = 0; b < r_data.radiolist.length; b++) {
 			if (dev_logs) {
-				console.log(`Reading radio ${b}...`);
+				console.log(`Reading radio ${b}: ${r_data.radiolist[b].name}...`);
 			}
 			
 			if (event_id != -1) {
-				if (b == radio_data.events[event_id].radio_id) {
+				if ((b == radio_data.events[event_id].radio_id) && (event_moved == false)) {
 					if (dev_logs) {
 						console.log(`Setting offset back to zero.`);
 					}
+					event_moved = true;
 					temp_offset = 0;
 					continue;
 				}

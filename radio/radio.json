@@ -10,6 +10,15 @@
 			"bg": "https://i.imgur.com/ksRPfI7.png"
 		},
 		{
+			"id": "PLWWTq06wH2yk",
+			"name": "Fungi Radio 2",
+			"section": "Main",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/E6L78wn.png",
+			"bg": "https://i.imgur.com/BbHwJex.png"
+		},
+		{
 			"id": "PLGgeOJev8QMQoMGfGwD2QGLbLAP-PhyR8",
 			"name": "Fungames Radio",
 			"section": "Main",
@@ -352,6 +361,15 @@
 			"bg": "https://media.giphy.com/media/ZHXz9MZbJI1YA/giphy.gif"
 		},
 		{
+			"id": "PLGgeOJev8QMSvXsa5P4MfRKHgJVwicxZj",
+			"name": "Halloween Radio",
+			"section": "Holiday",
+			"unlock_method": "toggle",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/BdrTi4K.png",
+			"bg": "https://i.imgur.com/MqO6pEC.png"
+		},
+		{
 			"id": "PLGgeOJev8QMRvqYxTbEudD46jk4GGb8x5",
 			"name": "Workout Radio",
 			"section": "Secret",
@@ -467,6 +485,15 @@
 			"unlock_password": "gamer",
 			"album": "https://i.imgur.com/DjXSCcT.png",
 			"bg": "https://i.imgur.com/lUsG0hn.png"
+		},
+		{
+			"id": "PLaDxM7L9siGwcVuR5Wna5ouS-YN7gT4KO",
+			"name": "Demon Tides Radio",
+			"section": "Soundtracks",
+			"unlock_method": "secret",
+			"unlock_password": "gamer",
+			"album": "https://i.imgur.com/ee4nM9f.png",
+			"bg": "https://i.imgur.com/wKl6seE.jpeg"
 		},
 		{
 			"id": "PLAD2502F2CB75CC90",
@@ -829,15 +856,6 @@
 			"bg": "https://i.imgur.com/0JpgveM.png"
 		},
 		{
-			"id": "PLGgeOJev8QMSvXsa5P4MfRKHgJVwicxZj",
-			"name": "Halloween Radio",
-			"section": "Holiday",
-			"unlock_method": "toggle",
-			"unlock_password": "NA",
-			"album": "https://i.imgur.com/BdrTi4K.png",
-			"bg": "https://i.imgur.com/MqO6pEC.png"
-		},
-		{
 			"id": "PLUBRITPk2Ku2pu7FklNqAf8vmRicLPfPY",
 			"name": "Vib-Ribbon Radio",
 			"section": "Soundtracks",
@@ -863,6 +881,141 @@
 			"unlock_password": "gamer",
 			"album": "https://cdn2.steamgriddb.com/icon/08a9ac631163ec4a1e6e2c6b730c7830/32/256x256.png",
 			"bg": "https://i.imgur.com/RaLJZ5V.png"
+		},
+		{
+			"id": "PLhqQblXS9-EQJOwtxq5oXDN8w4dOcVqQg",
+			"name": "Rock Band Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/LVLdYXm.png",
+			"bg": "https://i.imgur.com/dbfPu4c.gif"
+		},
+		{
+			"id": "PLhqQblXS9-ETTGnap9DgCnpBXi_CR3O_b",
+			"name": "Rock Band 2 Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/zAsqPJi.png",
+			"bg": "https://i.imgur.com/dbfPu4c.gif"
+		},
+		{
+			"id": "PLhqQblXS9-ESifttPf-JEXFq7nc5NZI-t",
+			"name": "Rock Band 3 Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/WEVCzeG.png",
+			"bg": "https://i.imgur.com/dbfPu4c.gif"
+		},
+		{
+			"id": "PLxbdseAQ0KyVvouf_Oz87AVIqHOmXnSdr",
+			"name": "Rock Band 4 Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/tF3AqFc.png",
+			"bg": "https://i.imgur.com/dbfPu4c.gif"
+		},
+		{
+			"id": "PLhqQblXS9-EQDoXBaEZJKtcD8erSfsihz",
+			"name": "Guitar Hero Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/T1wHZvt.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-ESFhD3BJUh_Gl3reVOvEBbw",
+			"name": "Guitar Hero II Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/mEViyLR.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-ETQ6uxIXL_FB4T4XSp3x44S",
+			"name": "Guitar Hero III Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://i.imgur.com/jrhX0eK.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-ERn779BtyMZ1NLbDKl2LcBb",
+			"name": "Guitar Hero: World Tour Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://cdn2.steamgriddb.com/logo/6b9938b3a148badea27e07af4ead5551.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-ESwcXifMM64iGHBzmeL4ft1",
+			"name": "Guitar Hero 5 Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://cdn2.steamgriddb.com/logo/3b139fd659d89d1c5b05b466cf768182.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-EQFXVyL06mjVJoklTb7K_i8",
+			"name": "Guitar Hero: Warriors of Rock Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://cdn2.steamgriddb.com/logo/48466242c299b0f499ad0f722673a15e.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-EQTesvrzn-B4pznZWIJH15M",
+			"name": "Guitar Hero Live Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://cdn2.steamgriddb.com/logo/06c765902df5e6af92864147e1995fa3.png",
+			"bg": "https://i.imgur.com/do0WuLD.png"
+		},
+		{
+			"id": "PLhqQblXS9-ES_rpaeppQqdz7JzGuxw7uz",
+			"name": "Lego Rock Band Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://cdn2.steamgriddb.com/logo/03fa53a658469b896ddb745d2706d470.png",
+			"bg": "https://cdn2.steamgriddb.com/hero/423aa9774a2b7131b0061979ecb645e8.png"
+		},
+		{
+			"id": "PLhqQblXS9-ERijhXGD2SDjxK04t702Q0I",
+			"name": "Band Hero Radio",
+			"section": "Rock",
+			"unlock_method": "secret",
+			"unlock_password": "hero",
+			"album": "https://cdn2.steamgriddb.com/logo/8d6f3fd4877a7237b93c33e9fd3f6613.png",
+			"bg": "https://cdn2.steamgriddb.com/hero/66b61bfc534373b8442dc37629365134.png"
+		},
+		{
+			"id": "PLGgeOJev8QMQStaQTgQBrKJJvOAiIla0b",
+			"name": "Long Radio",
+			"section": "Genres",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/L9jvEwt.png",
+			"bg": "https://i.imgur.com/eJxkSew.png"
+		},
+		{
+			"id": "PLGgeOJev8QMQoH_GeXbfULKeAc50XiGJC",
+			"name": "Country Radio",
+			"section": "Genres",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/Ep64yuq.png",
+			"bg": "https://i.imgur.com/iLcTIiN.png"
 		}
 	],
 	"misc": {
@@ -916,7 +1069,7 @@
 			"name": "Christmas",
 			"start_date": "12/1",
 			"end_date": "12/31",
-			"radio_id": 38,
+			"radio_id": 39,
 			"color_bg": "#023e00",
 			"color_fg": "#ff2b2b",
 			"splash_text": [
@@ -955,7 +1108,7 @@
 			"name": "Halloween",
 			"start_date": "10/1",
 			"end_date": "10/31",
-			"radio_id": 92,
+			"radio_id": 40,
 			"color_bg": "#14001c",
 			"color_fg": "#ff7800",
 			"splash_text": [
@@ -986,6 +1139,36 @@
 				"Fungi Radio is not responsible for bites, decapitations, or fleas!",
 				"It's been so long!",
 				"Join us, be our friend!"
+			]
+		},
+		{
+			"name": "Birthday",
+			"start_date": "11/21",
+			"end_date": "11/21",
+			"radio_id": 8,
+			"color_bg": "#3F5876",
+			"color_fg": "#3D1C00",
+			"splash_text": [
+				"Happy birday to me!",
+				"It's my birthday, now you have to listen to my radio.",
+				"woohoo!",
+				"Oh god I'm old...",
+				"Can you guess what today is??"
+			]
+		},
+		{
+			"name": "Birthday",
+			"start_date": "11/21",
+			"end_date": "11/21",
+			"radio_id": 7,
+			"color_bg": "#3F5876",
+			"color_fg": "#3D1C00",
+			"splash_text": [
+				"Happy birday to me!",
+				"It's my birthday, now you have to listen to my radio.",
+				"woohoo!",
+				"Oh god I'm old...",
+				"Can you guess what today is??"
 			]
 		}
 	]
