@@ -1183,7 +1183,7 @@ function generate_radiolist(r_data_a) {
 					if (dev_logs) {
 						console.log(`Setting offset back to zero.`);
 					}
-					event_moved = true;
+					//event_moved = true;
 					temp_offset = 0;
 					continue;
 				}
