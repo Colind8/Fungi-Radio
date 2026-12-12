@@ -1132,22 +1132,15 @@ function generate_radiolist(r_data_a) {
 		console.log(`Generating radiolist...`);
 	}
 	
-	r_offset = 0;
-	r_event = "";
-	
-	if (event_id != -1) { // TODO: FINISH THIS, OFFSET ALL OTHER RADIOS BY 1 AND MAKE SURE THE EVENT RADIO GOES TO THE RIGHT ID AAAAA
+	if (event_id != -1) {
 		if (dev_logs) {
-			console.log(`Moving event radio to the top...`);
+			console.log(`Creating Event Section and moving event radio to it...`);
 		}
 		let event_radio_id = radio_data.events[event_id].radio_id;
 		let event_obj = r_data.radiolist[event_radio_id];
 		event_obj.section = "Event";
 		event_obj.unlock_method = "Default";
 		sections.push("Event");
-		//r_data.radiolist.splice(event_radio_id,1);
-		//r_data.radiolist.unshift(event_obj);
-		
-		r_event = event_radio_id;
 		if (dev_logs) {
 			console.log(r_data);
 		}
@@ -1168,13 +1161,12 @@ function generate_radiolist(r_data_a) {
 	
 	for (var a = 0; a < sections.length; a++) {
 		let items_exist_in_section = false;
-		let temp_offset = r_offset;
 		if (dev_logs) {
 			console.log(`Starting section loop ${a}`);
 		}
 		for (b = 0; b < r_data.radiolist.length; b++) {
 			if (dev_logs) {
-				console.log(`Reading radio ${b}: ${r_data.radiolist[b].name}... ${temp_offset}`);
+				console.log(`Reading radio ${b}: ${r_data.radiolist[b].name}...`);
 			}
 			
 			if (r_data.radiolist[b].section == sections[a]) {
@@ -1183,26 +1175,7 @@ function generate_radiolist(r_data_a) {
 						if (dataobj.radiolist.disabled_radios.includes(r_data.radiolist[b].id) == false) {
 							items_exist_in_section = true;
 							r_string += `<div class="radiolist_album_div">`
-							if (event_id != -1 && b == 0 && a == 0) {
-								//event_moved = true;
-								console.log(".");
-								r_string += `<img class="radiolist_albums" draggable="false" src="${r_data.radiolist[b].album}" onclick="radiolist_select(${r_event})" title="${r_data.radiolist[b].name}">`;
-							} else {
-								if (r_offset != 0 && r_data.radiolist[b].section != sections[a]) {
-									console.log("-");
-									for (c = 0; r_data.radiolist[b - c].section == sections[a]; c++) {
-										temp_offset = temp_offset + c;
-									}
-									if (dev_logs) {
-										console.log(`Offset set to ${temp_offset}`);
-									}
-									r_string += `<img class="radiolist_albums" draggable="false" src="${r_data.radiolist[b].album}" onclick="radiolist_select(${b - temp_offset})" title="${r_data.radiolist[b].name}">`;
-								} else {
-									console.log("#");
-									r_string += `<img class="radiolist_albums" draggable="false" src="${r_data.radiolist[b].album}" onclick="radiolist_select(${b - temp_offset})" title="${r_data.radiolist[b].name}">`;
-								}
-							}
-							
+							r_string += `<img class="radiolist_albums" draggable="false" src="${r_data.radiolist[b].album}" onclick="radiolist_select(${b})" title="${r_data.radiolist[b].name}">`;
 							r_string += `<div id="radio_name_${b}"><a onclick="hyperlink_clicked()" target="_blank" href="https://www.youtube.com/playlist?list=${r_data.radiolist[b].id}">${r_data.radiolist[b].name}</a></div>`
 							r_string += `</div>`
 						}
