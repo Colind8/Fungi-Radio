@@ -13,8 +13,8 @@
 			"id": "PLWWTq06wH2yk",
 			"name": "Fungi Radio 2",
 			"section": "Main",
-			"unlock_method": "default",
-			"unlock_password": "NA",
+			"unlock_method": "secret",
+			"unlock_password": "hiddenfornow",
 			"album": "https://i.imgur.com/E6L78wn.png",
 			"bg": "https://i.imgur.com/BbHwJex.png"
 		},
@@ -368,6 +368,24 @@
 			"unlock_password": "NA",
 			"album": "https://i.imgur.com/BdrTi4K.png",
 			"bg": "https://i.imgur.com/MqO6pEC.png"
+		},
+		{
+			"id": "PLGgeOJev8QMQStaQTgQBrKJJvOAiIla0b",
+			"name": "Long Radio",
+			"section": "Genres",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/L9jvEwt.png",
+			"bg": "https://i.imgur.com/eJxkSew.png"
+		},
+		{
+			"id": "PLGgeOJev8QMQoH_GeXbfULKeAc50XiGJC",
+			"name": "Country Radio",
+			"section": "Genres",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/Ep64yuq.png",
+			"bg": "https://i.imgur.com/iLcTIiN.png"
 		},
 		{
 			"id": "PLGgeOJev8QMRvqYxTbEudD46jk4GGb8x5",
@@ -998,24 +1016,6 @@
 			"unlock_password": "hero",
 			"album": "https://cdn2.steamgriddb.com/logo/8d6f3fd4877a7237b93c33e9fd3f6613.png",
 			"bg": "https://cdn2.steamgriddb.com/hero/66b61bfc534373b8442dc37629365134.png"
-		},
-		{
-			"id": "PLGgeOJev8QMQStaQTgQBrKJJvOAiIla0b",
-			"name": "Long Radio",
-			"section": "Genres",
-			"unlock_method": "default",
-			"unlock_password": "NA",
-			"album": "https://i.imgur.com/L9jvEwt.png",
-			"bg": "https://i.imgur.com/eJxkSew.png"
-		},
-		{
-			"id": "PLGgeOJev8QMQoH_GeXbfULKeAc50XiGJC",
-			"name": "Country Radio",
-			"section": "Genres",
-			"unlock_method": "default",
-			"unlock_password": "NA",
-			"album": "https://i.imgur.com/Ep64yuq.png",
-			"bg": "https://i.imgur.com/iLcTIiN.png"
 		}
 	],
 	"misc": {
