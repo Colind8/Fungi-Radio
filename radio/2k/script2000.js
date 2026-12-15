@@ -650,6 +650,9 @@ function reshuffle() {
 		document.getElementById('status').innerHTML = "Reshuffling...";
 		for(let i = 0; i < radio_array.length; i++) {
 			radio_array[i] = radio_array[i].trim()
+			if (radio_array[i].length == 0) {
+				radio_array.splice(i,1);
+			}
 		}
 		for (let i = radio_array.length -1; i > 0; i--) {
 			let j = Math.floor(Math.random() * (i+1));
