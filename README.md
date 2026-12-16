@@ -53,7 +53,7 @@ Below is a sample of a radio object.
 ## Creating your own "radios" (Fungi Radio: 2000)
 Creating a radio for Fungi Radio 2000 is a much more complicated process. It's not recommended unless your playlist has over 200 songs and you want to listen to it all.
 
-Rather than loading a playlist directly, Fungi Radio 2000 reads text files that have a list of YouTube video IDs (separated by new lines). These text files are placed in `/radio/2k/radios`. To create these text files, you can create them manually (lol) or use a tool like this: https://github.com/Colind8/YT-Playlist-Extractor. After creating your text file make sure you get rid of any non-printing characters that aren't `\n`. I've personally had issues where `\r` would be there.
+Rather than loading a playlist directly, Fungi Radio 2000 reads text files that have a list of YouTube video IDs (separated by new lines). These text files are placed in `/radio/2k/radios`. To create these text files, you can create them manually (lol) or use a tool like YT-DLP or Google Takeout. Ensure the file extension is `.txt` (lowercase) for each file.
 
 After you create the text file, you need to edit `radiolist.json` found in `/radio/2k`. Fungi Radio 2000 as of now has less features than Fungi Radio default, so it's slightly different. The main difference is the multiple arrays which determine sections and the new "file" attribute.
 
