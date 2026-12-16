@@ -73,6 +73,15 @@
 			"bg": "https://i.imgur.com/fwsdaAD.png"
 		},
 		{
+			"file": "skel",
+			"name": "Skeltals Radio",
+			"section": "Members",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/twif5fJ.gif",
+			"bg": "https://i.imgur.com/QAtvasr.jpeg"
+		},		
+		{
 			"file": "edm",
 			"name": "EDM Radio",
 			"section": "Genres",
@@ -89,6 +98,15 @@
 			"unlock_password": "NA",
 			"album": "https://i.imgur.com/G6Ar3nj.png",
 			"bg": "https://i.imgur.com/dHKjN2r.png"
+		},
+		{
+			"file": "jk",
+			"name": "J/K POP Radio",
+			"section": "Genres",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/oi3v1fA.png",
+			"bg": "https://i.imgur.com/iR4artv.png"
 		},
 		{
 			"file": "metal",
@@ -134,6 +152,15 @@
 			"unlock_password": "NA",
 			"album": "https://i.imgur.com/JpnZCio.png",
 			"bg": "https://i.imgur.com/ssyCYL5.png"
+		},
+		{
+			"file": "vocaloid",
+			"name": "Vocaloid Radio",
+			"section": "Genres",
+			"unlock_method": "default",
+			"unlock_password": "NA",
+			"album": "https://i.imgur.com/2z5iwcd.png",
+			"bg": "https://cdn2.steamgriddb.com/hero/0d268c63f6edb66f7d5ce093467b1f10.png"
 		}
 	],
 	"misc": {
@@ -177,7 +204,9 @@
 			"Come along with me.",
 			"I'm smoking the track!",
 			"Man, it is a HOT one today.",
-			"It's been so long"
+			"It's been so long",
+			"Rannygazoo, let's have a tune!",
+			"Hey! Wanna listen to some tunes?"
 		]
 	}
 }
